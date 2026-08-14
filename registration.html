@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>course registration form</h1>
+    <from action="server.html" method="get" autocomplete="on">
+        <fieldset>
+            <legend>personal details </legend>
+        <lable for="">first name</lable>
+        <input type="text" placeholder="ex:anusha">
+        <br><br>
+        <label for="">sur name</label>
+        <input type="text" name="name"> <br><br>
+        <label for="">mobile number</label>
+        <input type="tel" name="mobile"><br><br>
+        <label for="">email</label>
+        <input type="email"><br><br>
+        <label for="">password</label>
+        <input type="password"><br><br>
+        <label for="">date of birth</label>
+        <input type="date"><br><br>
+        <label for="">age</label>
+        <input type="number"><br><br>
+        <label for="">gender</label>
+        <input name="gender" type="radio" value="M">
+        <label for="">male</label>
+        <input name="gender" type="radio" value="female">
+        <label for="">female</label>
+        <input name="gender" type="radio" values="O">
+        <label for="">other</label><br><br>
+        <label for="">select country</label>
+        <select> name="" id="">
+            <option value="">india</option>
+            <option value="">usa</option>
+            <option value="">uae</option>
+            <option value="">pak</option>
+            <option value="">russia</option>
+            <option value="">germany</option>
+            <option value="">canada</option>
+            <option value="">london</option>
+        </select><br><br>
+        <label for="">upload picture</label>
+        <input type=""file><br><br>
+        <input type="reset">
+        <button type="reset">clear</button>
+        <fieldset>
+            <legend>course details</legend>
+            <label for="">select course</label>
+            <select name="course" id="">
+                <option value="JFS">java full stack</option>
+                <option value="PFS">python full stack</option>
+                <option value="DA">data analysis</option>
+                <option value="ML">machine learning</option>
+                <option value="dev">devops</option>
+            </select><br><br>
+            <label for="">delivery mode</label>
+            <label type="checkbox">
+            <label for="">online mode</label>
+            <label type="checkbox"></label> 
+            <label for="">offline mode</label>
+            
+            <label for="">comments</label>
+            <textarea name="" id="" rows="10" cols="40"></textarea>
+        </fieldset>
+        <input type="submit">
+    </from>
+</body>
+</html>
